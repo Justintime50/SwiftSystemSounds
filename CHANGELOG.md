@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## v0.1.3 (2026-12-29)
+
+- Updates GitHub Actions to `actions/checkout@v7` and `actions/cache@v6`
+
 ## v0.1.2 (2022-08-29)
 
 - Refactors package to use mappings instead of a large switch/case statement to greatly reduce complexity
