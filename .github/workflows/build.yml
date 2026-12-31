@@ -7,9 +7,7 @@ on:
       - '.swiftlint.yml'
       - '**/*.swift'
     branches:
-      - "**"
-    tags:
-      - "!**"
+      - main
   pull_request:
     paths:
       - '.github/workflows/build.yml'
