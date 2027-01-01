@@ -1,18 +1,10 @@
 name: build
 
-on: 
+on:
   push:
-    paths:
-      - '.github/workflows/build.yml'
-      - '.swiftlint.yml'
-      - '**/*.swift'
     branches:
       - main
   pull_request:
-    paths:
-      - '.github/workflows/build.yml'
-      - '.swiftlint.yml'
-      - '**/*.swift'
   workflow_dispatch:
 
 jobs:
